@@ -1,0 +1,1 @@
+C:\Users\Astana\Desktop\MyPrograms\5x5in10x15\.venv\Scripts\python.exe C:\Users\Astana\Desktop\MyPrograms\5x5in10x15\main.py
